@@ -1,0 +1,94 @@
+Eidetic - Contextual Screenshot Search
+=======================================
+
+Project Structure:
+------------------
+
+eidetic/
+│
+├── 📱 Frontend (React + TypeScript)
+│   ├── src/
+│   │   ├── components/         [Empty - Ready for your UI components]
+│   │   ├── types/
+│   │   │   └── index.ts       [✓ Core TypeScript types defined]
+│   │   ├── assets/            [Vite assets]
+│   │   ├── App.tsx            [✓ Main app component]
+│   │   ├── main.tsx           [✓ Entry point + CSS import]
+│   │   └── index.css          [✓ Tailwind v4 configured]
+│   │
+│   ├── public/                [Static assets]
+│   ├── index.html             [HTML entry]
+│   ├── vite.config.ts         [✓ Vite configuration]
+│   ├── tsconfig.json          [✓ TypeScript config]
+│   ├── tailwind.config.js     [✓ Tailwind v4 config]
+│   ├── postcss.config.js      [✓ PostCSS config]
+│   └── package.json           [✓ All dependencies installed]
+│
+├── 🦀 Backend (Rust + Tauri v2)
+│   └── src-tauri/
+│       ├── src/
+│       │   ├── clip/
+│       │   │   └── mod.rs     [✓ CLIP module stub]
+│       │   ├── db/
+│       │   │   └── mod.rs     [✓ Database module stub]
+│       │   ├── watcher/
+│       │   │   └── mod.rs     [✓ File watcher stub]
+│       │   ├── main.rs        [✓ Tauri entry point]
+│       │   └── lib.rs         [✓ Library file]
+│       │
+│       ├── models/            [Directory for ONNX models]
+│       │   └── README.md      [✓ Model setup guide]
+│       ├── Cargo.toml         [✓ Rust dependencies]
+│       └── tauri.conf.json    [✓ App configuration]
+│
+├── 📚 Documentation
+│   └── docs/
+│       ├── ARCHITECTURE.md    [✓ System design overview]
+│       ├── GETTING_STARTED.md [✓ Implementation guide]
+│       └── SETUP_COMPLETE.md  [✓ Setup summary]
+│
+├── 📋 Project Files
+│   ├── README.md              [✓ Project overview]
+│   ├── .gitignore             [✓ Updated with model/db exclusions]
+│   └── PROJECT_STRUCTURE.txt  [This file]
+│
+└── Status: ✅ READY FOR DEVELOPMENT
+
+Quick Start:
+-----------
+1. Download CLIP ONNX models → src-tauri/models/
+2. Add Rust dependencies (ort, rusqlite, notify, image)
+3. Implement core modules (clip, db, watcher)
+4. Build UI components
+5. Run: npm run tauri dev
+
+Dependencies Installed:
+----------------------
+Frontend:
+  ✓ React 19 + TypeScript
+  ✓ Tailwind CSS v4
+  ✓ @tauri-apps/api
+  ✓ @tauri-apps/plugin-global-shortcut
+  ✓ cmdk (command palette)
+  ✓ react-masonry-css (grid layout)
+  ✓ lucide-react (icons)
+
+Backend:
+  ✓ Tauri v2 framework
+  ✓ Serde (JSON serialization)
+
+Build Status:
+------------
+✓ TypeScript compilation: PASS
+✓ Vite build: PASS
+✓ Tailwind CSS: CONFIGURED
+✓ All dependencies: INSTALLED
+
+Project Vision:
+--------------
+"Search your screenshots by vibe, not keywords"
+
+A local-first screenshot search engine powered by AI (CLIP).
+Find images using natural language instead of manual tagging.
+
+Next Steps: See docs/GETTING_STARTED.md
